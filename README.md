@@ -1,6 +1,6 @@
 # Bulding-Energy-Records
 # Building Energy Records
-# Student Name: ALICWAHAB
+# Student Name: ALIWAHAB
 # Registration No.: 24jzele0589
 import math
 
